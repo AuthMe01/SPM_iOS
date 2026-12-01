@@ -26,13 +26,13 @@ let package = Package(
         ),
         .binaryTarget(
             name: "AuthMe",
-            url: "https://storage.googleapis.com/authme-mobile.appspot.com/iOS/core/2.9.34/AuthMe.xcframework.zip",
-            checksum: "c178cf8ed27170257ad1cfb25b1563c703e4c343e9598e12a288b8b0581567dc"
+            url: "https://storage.googleapis.com/authme-mobile.appspot.com/iOS/core/2.9.35/AuthMe.xcframework.zip",
+            checksum: "0f8458cb7ea5acd74d29243a0619d2707513487e9380cf4536cb7a061caeb426"
         ),
         .binaryTarget(
             name: "AuthMeUI",
-            url: "https://storage.googleapis.com/authme-mobile.appspot.com/iOS/core/2.9.34/AuthMeUI.xcframework.zip",
-            checksum: "3e683bc2176aa2acae7193fe65dd5e2b014b11e060659429c85a27ed7ae935e7"
+            url: "https://storage.googleapis.com/authme-mobile.appspot.com/iOS/core/2.9.35/AuthMeUI.xcframework.zip",
+            checksum: "c4b1cc0a5e2dcb146f7a96900843d3573b7aa4f839691fe19840cbd74f4e667e"
         ),
         .binaryTarget(
             name: "Algo",
